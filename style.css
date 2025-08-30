@@ -1,0 +1,55 @@
+*{
+
+    margin : 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family:'Times New Roman', Times, serif;
+
+}
+
+.back{
+
+    width: 100%;
+    height: 100vh;
+    /* border: 2px solid black; */
+    background-image: url(pictures/picture3.jpg);
+    background-size: cover;
+
+}
+
+.text{
+
+    display: flex;
+    flex-direction: row;
+    align-items: flex-end;
+    width: 100%;
+    height: 100%;
+    
+}
+.box{
+
+    width: 100%;
+    height: 35%;
+    /* border: 1px solid black; */
+    background-color:rgb(234, 176, 101);
+    border-radius: 10px;
+    
+
+}
+
+.t{
+    margin-left: 20px;
+}
+.t1{
+    margin-top: 20px;
+}
+
+.t2{
+    margin-top: 15px;
+}
+button{
+    width: 30%;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+}
